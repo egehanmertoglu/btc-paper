@@ -1,0 +1,266 @@
+11-28 04:28:52 başladı, bitiş 11:00, bakiye 2000.0
+11-28 04:28:54 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:28:54 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:28:54 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:28:54 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:28:54 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:28:54 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:28:54 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:28:54 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:28:54 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:28:54 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:28:54 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:28:54 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:28:54 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:28:54 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:28:54 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:28:54 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:28:54 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:28:54 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:28:54 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:28:54 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:28:54 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:28:54 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:28:54 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:28:54 haber: Here’s what happened in crypto today
+11-28 04:28:54 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:28:54 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:28:54 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:28:54 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:28:54 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:28:54 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:28:54 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:28:54 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:28:54 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:28:54 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:28:54 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:28:54 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:28:54 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:28:54 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:28:54 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:28:54 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:28:54 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:28:54 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:28:54 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:28:54 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:28:54 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:28:54 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:28:54 NEGATİF HABER -> 1 saat yeni giriş yok: ['Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin', 'Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin', 'Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack', 'Japan’s crypto security group taps SEAL to speed up hack response', 'Binance completes withdrawal recovery four weeks after $6.3B hack']
+----- v2: 5 teknik x 2 TF -----
+11-28 04:34:43 === BACKTEST 15m (789 mum) | al-ve-tut: -60.91$
+11-28 04:34:43   ema20/50 15m             +54.67$  işlem   9  kazanma % 56  maxDD %1.7
+11-28 04:34:43   rsi+sma200 15m           -14.88$  işlem  11  kazanma % 45  maxDD %2.5
+11-28 04:34:43   donch+hacim 15m          -64.56$  işlem  35  kazanma % 43  maxDD %7.0
+11-28 04:34:43   donchian 15m             -92.68$  işlem  37  kazanma % 41  maxDD %7.7
+11-28 04:34:43   bollinger 15m           -227.96$  işlem  57  kazanma % 46  maxDD %14.8
+11-28 04:34:45 === BACKTEST 1h (789 mum) | al-ve-tut: -503.48$
+11-28 04:34:45   ema20/50 1h              +81.47$  işlem  12  kazanma % 58  maxDD %3.5
+11-28 04:34:45   donchian 1h              +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:34:45   donch+hacim 1h           +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:34:45   rsi+sma200 1h            -21.12$  işlem  11  kazanma % 55  maxDD %2.2
+11-28 04:34:45   bollinger 1h            -199.95$  işlem  48  kazanma % 50  maxDD %14.3
+11-28 04:34:45 CANLI başladı, bitiş 11:00, 10 hesap x 2000.0$
+11-28 04:34:46 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:34:46 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:34:46 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:34:46 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:34:46 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:34:46 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:34:46 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:34:46 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:34:46 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:34:46 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:34:46 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:34:46 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:34:46 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:34:46 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:34:46 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:34:46 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:34:46 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:34:46 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:34:46 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:34:46 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:34:46 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:34:46 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:34:46 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:34:46 haber: Here’s what happened in crypto today
+11-28 04:34:46 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:34:46 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:34:46 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:34:46 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:34:46 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:34:46 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:34:46 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:34:46 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:34:46 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:34:46 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:34:46 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:34:46 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:34:46 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:34:46 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:34:46 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:34:46 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:34:46 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:34:46 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:34:46 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:34:46 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:34:46 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:34:46 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:34:46 NEGATİF HABER -> 1 saat yeni giriş yok: ['Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin', 'Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin', 'Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack', 'Japan’s crypto security group taps SEAL to speed up hack response', 'Binance completes withdrawal recovery four weeks after $6.3B hack']
+11-28 04:34:49 === SKOR 04:34 BTC 60215 | al-ve-tut: -3.96$
+11-28 04:34:49   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:34:49   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+----- v2.1: haber filtresi düzeltildi -----
+11-28 04:35:18 === BACKTEST 15m (789 mum) | al-ve-tut: -60.91$
+11-28 04:35:18   ema20/50 15m             +54.67$  işlem   9  kazanma % 56  maxDD %1.7
+11-28 04:35:18   rsi+sma200 15m           -14.88$  işlem  11  kazanma % 45  maxDD %2.5
+11-28 04:35:18   donch+hacim 15m          -64.56$  işlem  35  kazanma % 43  maxDD %7.0
+11-28 04:35:18   donchian 15m             -92.68$  işlem  37  kazanma % 41  maxDD %7.7
+11-28 04:35:18   bollinger 15m           -227.96$  işlem  57  kazanma % 46  maxDD %14.8
+11-28 04:35:21 === BACKTEST 1h (789 mum) | al-ve-tut: -503.48$
+11-28 04:35:21   ema20/50 1h              +81.47$  işlem  12  kazanma % 58  maxDD %3.5
+11-28 04:35:21   donchian 1h              +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:35:21   donch+hacim 1h           +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:35:21   rsi+sma200 1h            -21.12$  işlem  11  kazanma % 55  maxDD %2.2
+11-28 04:35:21   bollinger 1h            -199.95$  işlem  48  kazanma % 50  maxDD %14.3
+11-28 04:35:21 CANLI başladı, bitiş 11:00, 10 hesap x 2000.0$
+11-28 04:35:21 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:35:21 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:35:21 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:35:21 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:35:21 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:35:21 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:35:21 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:35:21 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:35:21 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:35:21 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:35:21 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:35:21 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:35:21 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:35:21 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:35:21 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:35:21 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:35:21 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:35:21 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:35:21 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:35:21 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:35:21 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:35:21 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:35:21 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:35:21 haber: Here’s what happened in crypto today
+11-28 04:35:21 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:35:21 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:35:21 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:35:21 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:35:21 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:35:21 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:35:21 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:35:21 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:35:21 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:35:21 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:35:21 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:35:21 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:35:21 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:35:21 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:35:21 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:35:21 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:35:21 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:35:21 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:35:21 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:35:21 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:35:21 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:35:21 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:35:25 === SKOR 04:35 BTC 60214 | al-ve-tut: -3.96$
+11-28 04:35:25   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:35:25   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+----- v2.2: +donch+trend -----
+11-28 04:37:16 === BACKTEST 15m (789 mum) | al-ve-tut: -60.91$
+11-28 04:37:16   ema20/50 15m             +54.67$  işlem   9  kazanma % 56  maxDD %1.7
+11-28 04:37:16   rsi+sma200 15m           -14.88$  işlem  11  kazanma % 45  maxDD %2.5
+11-28 04:37:16   donch+hacim 15m          -64.56$  işlem  35  kazanma % 43  maxDD %7.0
+11-28 04:37:16   donchian 15m             -92.68$  işlem  37  kazanma % 41  maxDD %7.7
+11-28 04:37:16   donch+trend 15m         -117.74$  işlem  29  kazanma % 38  maxDD %8.3
+11-28 04:37:16   bollinger 15m           -227.96$  işlem  57  kazanma % 46  maxDD %14.8
+11-28 04:37:18 === BACKTEST 1h (789 mum) | al-ve-tut: -503.48$
+11-28 04:37:18   ema20/50 1h              +81.47$  işlem  12  kazanma % 58  maxDD %3.5
+11-28 04:37:18   donch+trend 1h           +58.41$  işlem  26  kazanma % 46  maxDD %3.7
+11-28 04:37:18   donchian 1h              +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:37:18   donch+hacim 1h           +12.34$  işlem  35  kazanma % 43  maxDD %4.7
+11-28 04:37:18   rsi+sma200 1h            -21.12$  işlem  11  kazanma % 55  maxDD %2.2
+11-28 04:37:18   bollinger 1h            -199.95$  işlem  48  kazanma % 50  maxDD %14.3
+11-28 04:37:18 CANLI başladı, bitiş 11:00, 12 hesap x 2000.0$
+11-28 04:37:19 haber: Kalshi turns to small businesses as legal battles threaten forecasts on sports
+11-28 04:37:19 haber: Bitcoin 'death cross' is coming. Here's what happened after previous 13.
+11-28 04:37:19 haber: Bitcoin on course to end seven-week losing streak while trailing stock rebound 
+11-28 04:37:19 haber: Live updates: Bitcoin's Thanksgiving gains prove fleeting
+11-28 04:37:19 haber: Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin
+11-28 04:37:19 haber: Injective asks SEC to allow order books for tokenized stock trading
+11-28 04:37:19 haber: Brazil’s stock exchange teams up with major banks to launch real-pegged stablecoin
+11-28 04:37:19 haber: Tether can freeze stolen crypto in minutes. Getting it back can take years.
+11-28 04:37:19 haber: Bitcoin tops $61,000 as Nasdaq futures extend Wednesday’s rebound
+11-28 04:37:19 haber: Monero suffers biggest single-day slide in over 5 months. Here’s why
+11-28 04:37:19 haber: Ripple's lending plan moves closer to tapping XRP Ledger's $800 million in stablecoins
+11-28 04:37:19 haber: Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack
+11-28 04:37:19 haber: Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know
+11-28 04:37:19 haber: A tiny payment can expose the IP address behind a bitcoin wallet, developer finds
+11-28 04:37:19 haber: Bitcoin’s dormant supply rises, a behavior seen during previous bear-market bottoming phases
+11-28 04:37:19 haber: Crypto for Advisors: Four questions to ask before trusting a crypto exchange
+11-28 04:37:19 haber: Spain gives anti-laundering unit power to freeze crypto accounts without a judge
+11-28 04:37:19 haber: Standard Chartered's Zodia Custody suffers data breach, exposing client information
+11-28 04:37:19 haber: Bitcoin ETFs are bleeding cash and the Fed is unlikely to help
+11-28 04:37:19 haber: Hong Kong-based crypto trading firm Auros is winding down operations
+11-28 04:37:19 haber: Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving
+11-28 04:37:19 haber: Nvidia shipment freeze and U.S. chip curbs put AI stocks under pressure
+11-28 04:37:19 haber: New York Attorney General wins $1.4 billion ruling against founders of crypto trading firm NovaTech
+11-28 04:37:19 haber: Here’s what happened in crypto today
+11-28 04:37:19 haber: Franklin Templeton makes room for HYPE in crypto index ETF
+11-28 04:37:19 haber: Bitcoin whales pile into BTC despite shrinking profit cushion
+11-28 04:37:19 haber: China sets March 2027 rollout for blockchain identity regulations
+11-28 04:37:19 haber: Bitcoin price drops below $59K as Anthropic joins tech stock rebound
+11-28 04:37:19 haber: What was Coinbase worth while Nasdaq was closed?
+11-28 04:37:19 haber: Binance to launch tokenized IPO program after regulatory approval: Yi He
+11-28 04:37:19 haber: Brazil’s stock exchange pushes stablecoin launch back to 2027
+11-28 04:37:19 haber: Austria-supervised crypto firms report 20.4B euros in H1 trading volume
+11-28 04:37:19 haber: Bitcoin supply metric hits 11-year low as new ‘capitulation’ signal arrives
+11-28 04:37:19 haber: Bluefin to shut down perps, refocus on spot trading and tokenized RWAs
+11-28 04:37:19 haber: ESMA to overhaul EU’s MiCA crypto register in 2027
+11-28 04:37:19 haber: New York AG secures $1.37B court judgment against NovaTech founders
+11-28 04:37:19 haber: Japan’s crypto security group taps SEAL to speed up hack response
+11-28 04:37:19 haber: Ethereum devs set Glamsterdam’s Hoodi rollout for mid-December after delays
+11-28 04:37:19 haber: AI is driving a flood of crypto bug reports. Now it’s helping sort them
+11-28 04:37:19 haber: Privacy coins face diverging fortunes as KuCoin moves to drop Monero
+11-28 04:37:19 haber: ‘Very racist’ Netflix SBF series, BitMart’s $319M shortfall: Asia Express
+11-28 04:37:19 haber: BNB Chain details new layer-1 for trading, private finance and AI
+11-28 04:37:19 haber: Binance completes withdrawal recovery four weeks after $6.3B hack
+11-28 04:37:19 haber: UK is ‘getting it wrong’ on DeFi regulation, says Coinbase
+11-28 04:37:19 haber: Japan weighs tighter oversight of DeFi, self-custodial wallets
+11-28 04:37:19 haber: Spain moves to grant financial watchdog power to freeze crypto accounts
+11-28 04:37:22 === SKOR 04:37 BTC 60195 | al-ve-tut: -3.96$
+11-28 04:37:22   ema20/50 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donchian 15m              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donch+hacim 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donch+trend 15m           +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   rsi+sma200 15m            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   bollinger 15m             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   ema20/50 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donchian 1h               +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donch+hacim 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   donch+trend 1h            +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   rsi+sma200 1h             +0.00$  işlem   0  kazanma %  0  maxDD %0.0
+11-28 04:37:22   bollinger 1h              +0.00$  işlem   0  kazanma %  0  maxDD %0.0
