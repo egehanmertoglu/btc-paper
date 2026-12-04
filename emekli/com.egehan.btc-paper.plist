@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>Label</key><string>com.egehan.btc-paper</string>
+<key>ProgramArguments</key><array><string>/usr/bin/caffeinate</string><string>-i</string><string>/opt/homebrew/opt/python@3.13/bin/python3.13</string><string>/Users/egehan/btc-paper/bot.py</string></array>
+<key>WorkingDirectory</key><string>/Users/egehan/btc-paper</string>
+<key>RunAtLoad</key><true/>
+<key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+<key>ThrottleInterval</key><integer>60</integer>
+<key>StandardOutPath</key><string>/dev/null</string>
+<key>StandardErrorPath</key><string>/Users/egehan/btc-paper/err.log</string>
+</dict></plist>
